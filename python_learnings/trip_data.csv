@@ -1,0 +1,4 @@
+trip_id,pickup_location,dropoff_location,passenger_count,fare_amount
+1,Manhattan,Brooklyn,2,25.5
+2,Queens,Bronx,1,15.0
+3,Brooklyn,Manhattan,3,30.0
